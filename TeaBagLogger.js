@@ -1,4 +1,4 @@
-function doPost(e) {
+erfunction doPost(e) {
   try {
     const ss = SpreadsheetApp.getActiveSpreadsheet();
     const scriptTimeZone = Session.getScriptTimeZone();
@@ -83,7 +83,8 @@ function doPost(e) {
     sheet.getRange(2, 1, newLastRow - 1, 6).setHorizontalAlignment("center");
 
     // Email notification
-    const recipients = "bimsarads@gmail.com, mike@devagiri-teas.com, gm@devagiri-estate.com";
+    const recipients = "ENTER YOUR EMAIL ADDRESS
+    ";
     const subject = "Tea Bag Count Received";
 
     const htmlBody = `
@@ -116,3 +117,4 @@ function doPost(e) {
     return ContentService.createTextOutput("Error: " + err.toString());
   }
 }
+
